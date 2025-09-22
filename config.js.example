@@ -1,0 +1,16 @@
+const config = {
+  ROUTER_API_URL:
+    "ROUTER_API_URL",
+  LOG_READER_API_URL:
+    "LOG_READER_API_URL",
+  S3_URLS: {
+    link1:
+      "S3_URLS.link1",
+    link2:
+      "S3_URLS.link2",
+    link3:
+      "S3_URLS.link3",
+    link4:
+      "S3_URLS.link4",
+  },
+};
